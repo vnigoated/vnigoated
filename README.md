@@ -1,159 +1,81 @@
-# Hi, I'm Varun Inamdar
+<h1 align="center">Hi, I'm Varun Inamdar</h1>
+<h3 align="center">AI/ML Engineer · Researcher in efficient language models & sports analytics</h3>
 
 <p align="center">
-  <b>AI Engineer • Full-Stack Developer • Cybersecurity Enthusiast</b><br>
-  🎓 B.Tech Artificial Intelligence @ Vishwakarma University, Pune<br>
-  🎯 Honors in Cybersecurity (CGPA: 9.0)
-</p>
-
-<p align="center">
-  <a href="mailto:vninamdar03@gmail.com">Email</a> •
-  <a href="https://www.linkedin.com/in/varun-inamdar03/">LinkedIn</a> •
-  <a href="https://github.com/vnigoated">GitHub</a> •
-  <a href="https://varun.sparkstudio.co.in/">Portfolio</a>
+  <a href="https://arxiv.org/abs/2611.00877"><img src="https://img.shields.io/badge/arXiv-2611.00877-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv"></a>
+  <a href="https://doi.org/10.5281/zenodo.24557592"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24557592-1682D4?style=flat-square&logo=zenodo&logoColor=white" alt="Zenodo DOI"></a>
+  <a href="mailto:vninamdar03@gmail.com"><img src="https://img.shields.io/badge/Email-vninamdar03%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=vnigoated&style=flat-square&color=0b3d91&label=Profile+views" alt="Profile views">
 </p>
 
 ---
 
-## 🚀 About Me
+### About me
 
-- 🧠 Building **RAG systems, Agentic AI workflows, and LLM-powered platforms**
-- ⚙️ Designing **scalable async pipelines (Redis, BullMQ, event-driven systems)**
-- 🔐 Skilled in **Web Security, VAPT, OWASP tools**
-- ☁️ Deploying production systems with **AWS, Docker, CI/CD**
-- 🎯 Focused on **real-world AI systems that scale to users & industry use-cases**
-
----
-
-## 💼 Experience
-
-### **Software Developer Intern — BuildUp Global**
-📍 Pune | 🗓️ Jan 2026 – Present  
-
-- Transformed early-stage POCs into a **production-ready GenAI platform**
-- Reduced **prototype → release time by 30%**
-- Built **Redis-based rate limiting system** for API stability  
-- Developed **GitHub Actions CI/CD pipeline**
-  - ⬇️ API failures by **40%**
-  - ⬇️ Manual deployment effort by **60%**
+- 🎓 Final-year B.Tech in **Artificial Intelligence** (Honors in Cybersecurity) · **Department topper**, 3rd year
+- 🔬 Research on **what breaks when we make ML models smaller**, and on **how far we can trust sports tracking data**
+- ⚽ Building **PitchLens**, open football analytics from broadcast video
+- 🛠️ Ship production GenAI systems: RAG, agents, LLM pipelines, CI/CD
+- 🏆 1st place: **VOIS Marathon 2026** (650+ teams) · **IBM Hackathon** · **Codeathon ML 2025**
 
 ---
 
-### **Software Developer Intern — Bootcoding**
-📍 Remote | 🗓️ Oct 2025 – Nov 2025  
+### 🔬 Research
 
-- Built **Resume Analyzer system** using **NestJS + PostgreSQL + LLMs**
-- Designed **AI parsing & scoring pipeline**
-- Developed **async YouTube + PDF summarization system**
-  - Used **BullMQ + Redis queues**
-  - ⬆️ Processing speed by **30%**
+| | Paper | Status |
+|---|---|---|
+| ⚽ | **How Much Can You Trust Broadcast Pressing Data?** Visibility bias in team pressing metrics, its drivers, and a correction validated on real broadcast video. *Single author.* | Under peer review · [code](https://github.com/vnigoated/Football_Analytics) · [DOI](https://doi.org/10.5281/zenodo.24557592) |
+| 🧠 | **What Breaks and What Comes Back:** Capability Damage and Recovery in Depth-Pruned Small Language Models | [arXiv:2611.00877](https://arxiv.org/abs/2611.00877) · [code](https://github.com/vnigoated/depth-pruned-slm-recovery) |
+| 🔗 | Robust Decentralized Federated Learning via Drift-Aware Dynamic Gradient Pruning | IEEE ICONAT 2026 |
+| 🛡️ | Zero-Contamination Incident Response: NFS-Based Remote Forensic Execution with WORM Evidence Storage | IEEE ICUIS 2026 |
+| 👁️ | Explainable AI in Diabetic Retinopathy Diagnosis (CNN + Grad-CAM) | Book chapter, CRC Press |
 
----
-
-### **AI Engineer Intern — Payload Drone (Vishwakarma University)**
-📍 Pune | 🗓️ Jun 2024 – Dec 2024  
-
-- Built **high-payload autonomous drone system** (Defence use-case)
-- Improved **flight stability by 22%**
-- Developed **GPS-independent Visual SLAM pipeline**
-  - YOLOv5 + MiDaS
-  - Achieved **92% localization accuracy**
-- Optimized edge inference
-  - ⬇️ latency by **40% (quantization)**
+**Key results**
+- Broadcast tracking **undercounts a team's active pressers by 22.6%**. A one-number correction cuts the error from **21.9% to 3.0%** on unseen stadiums and matches.
+- Depth pruning drives **function calling and maths to near zero** in every model family, and damaged capabilities break in a consistent order (**Kendall's W = 0.92**).
 
 ---
 
-## 🧠 Projects
+### 🚀 Featured projects
 
-### 🥗 **AI Diet Plan RAG Agent**
-- Built using **IBM Watsonx + Granite Models + FAISS**
-- RAG system over **10K+ nutrition records**
-- Context-aware **personalized meal planning engine**
-
----
-
-### 🏭 **Skoda AI/ML Energy Management System**
-- Built intelligent **BMS/EMS system for manufacturing**
-- Time-series forecasting → **87% accuracy**
-- Reduced energy waste by **18%**
-- Predictive failure detection:
-  - **91% precision**
-  - **48-hour early alerts**
-  - ⬇️ downtime by **25%**
+| Project | What it does | Stack |
+|---|---|---|
+| [**PitchLens**](https://github.com/vnigoated/Football_Analytics) | Broadcast video → players, roles, teams and pitch positions; camera model fitted to real broadcasts; pressing-bias correction | Python · RF-DETR · OC-SORT · kloppy |
+| [**Call Comply**](https://github.com/vnigoated/call_comply) | Multilingual call-centre audio → transcript, SOP compliance, analytics and semantic search | FastAPI · AssemblyAI · Llama-3.3-70B · Next.js |
+| [**Cybersecurity AI Mentor**](https://github.com/vnigoated/Cyber_tutor_mentor) | RAG tutor over NIST and OWASP with conversation memory and streaming | LlamaIndex · Chainlit · Groq · Docker |
+| [**DB Retina**](https://github.com/vnigoated/db_retina) | Retina image classification with medical explanations | CNN · React · Gemini |
+| [**Payment Gateway**](https://github.com/vnigoated/payment_gateway) | GST invoicing, UPI QR checkout, webhooks and a merchant API | FastAPI · SQLAlchemy · Next.js |
 
 ---
 
-### 🎓 **GradeU — AI Learning Platform**
-🔗 https://www.gradeu.in  
+### 🛠️ Tech stack
 
-- Built **Agentic AI-based adaptive learning system**
-- Serving **200+ users**
-- ⬇️ Drop-off rate by **35%**
-- Features:
-  - RAG-based **“Chat with Course”**
-  - Async LLM pipelines using **BullMQ + Redis**
-  - Multi-DB architecture (**Supabase + MongoDB**)
-- Deployed on **AWS EC2 with Docker**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,ts,js,react,nextjs,nodejs,fastapi,flask,postgres,mongodb,redis,docker,aws,git,linux&perline=10" alt="Tech stack">
+</p>
 
----
-
-## 🛠️ Tech Stack
-
-**Languages:**  
-Python • JavaScript • TypeScript  
-
-**Frameworks:**  
-React • Next.js • Node.js • FastAPI • Express • Flask  
-
-**AI/ML:**  
-PyTorch • Transformers • LangChain • LangGraph • LlamaIndex • FAISS • OpenCV  
-
-**Databases:**  
-PostgreSQL • MongoDB • Redis • Pinecone  
-
-**DevOps & Tools:**  
-Docker • AWS • GitHub Actions • Vercel • MLflow • n8n •  
-
-**Cybersecurity:**  
-BurpSuite • OWASP ZAP • VAPT  
+**ML / NLP:** PyTorch · Transformers · PEFT/LoRA · lm-evaluation-harness · spaCy · OpenCV
+**LLM systems:** RAG · Agents · LangChain · LangGraph · LlamaIndex · FAISS · pgvector · Ollama
+**Sports data:** kloppy · unravelsports · mplsoccer · tracking & event data
+**Security:** VAPT · OWASP ZAP · Burp Suite · SIEM/SOAR · digital forensics
 
 ---
 
-## 📊 GitHub Insights
+### 📊 GitHub analytics
 
 <p align="center">
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=vnigoated&theme=dark" alt="GitHub Streak" /></a>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vnigoated&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vnigoated&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top languages">
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vnigoated&theme=radical" />
+  <img src="https://streak-stats.demolab.com?user=vnigoated&hide_border=true&theme=tokyonight" alt="GitHub streak">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vnigoated&theme=react-dark&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vnigoated&hide_border=true&theme=tokyo-night&area=true" alt="Contribution activity graph">
 </p>
 
 ---
 
-## 🏆 Achievements
-
-- 🥇 **1st Place — IBM Hackathon**
-  - Built multi-agent AI system using Watsonx  
-  - Presented at **IBM Summit, Delhi**
-- 🏆 **VOIS Marathon 2026**
-- 📄 **Springer Research Publication**
-- 🛕 Built AI crowd system handling **200,000+ people (Navratri, Pune)**
-
----
-
-## ⚡ What I'm Focused On
-
-- Building **Agentic AI platforms (beyond chatbots)**
-- Scaling **Intelligent systems to production**
-- Exploring **AI + Cybersecurity intersection*
-
----
-
-<p align="center">
-  <b>⚡ I build real-world AI systems that scale to production.</b>
-</p>
+<p align="center"><i>Open to research collaborations in efficient ML, LLM evaluation and sports analytics.</i></p>

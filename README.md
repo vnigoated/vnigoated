@@ -24,14 +24,12 @@
 
 | | Paper | Status |
 |---|---|---|
-| ⚽ | **How Much Can You Trust Broadcast Pressing Data?** Visibility bias in team pressing metrics, its drivers, and a correction validated on real broadcast video. *Single author.* | Under peer review · [code](https://github.com/vnigoated/Football_Analytics) · [DOI](https://doi.org/10.5281/zenodo.24557592) |
 | 🧠 | **What Breaks and What Comes Back:** Capability Damage and Recovery in Depth-Pruned Small Language Models | [arXiv:2611.00877](https://arxiv.org/abs/2611.00877) · [code](https://github.com/vnigoated/depth-pruned-slm-recovery) |
 | 🔗 | Robust Decentralized Federated Learning via Drift-Aware Dynamic Gradient Pruning | IEEE ICONAT 2026 |
 | 🛡️ | Zero-Contamination Incident Response: NFS-Based Remote Forensic Execution with WORM Evidence Storage | IEEE ICUIS 2026 |
 | 👁️ | Explainable AI in Diabetic Retinopathy Diagnosis (CNN + Grad-CAM) | Book chapter, CRC Press |
 
 **Key results**
-- Broadcast tracking **undercounts a team's active pressers by 22.6%**. A one-number correction cuts the error from **21.9% to 3.0%** on unseen stadiums and matches.
 - Depth pruning drives **function calling and maths to near zero** in every model family, and damaged capabilities break in a consistent order (**Kendall's W = 0.92**).
 
 ---

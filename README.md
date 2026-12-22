@@ -28,6 +28,7 @@
 | 🔗 | Robust Decentralized Federated Learning via Drift-Aware Dynamic Gradient Pruning | IEEE ICONAT 2026 |
 | 🛡️ | Zero-Contamination Incident Response: NFS-Based Remote Forensic Execution with WORM Evidence Storage for Enterprise Web Services | IEEE ICUIS 2026 · [DOI: 10.1109/ICUIS70669.2026.11790552](https://doi.org/10.1109/ICUIS70669.2026.11790552) |
 | 👁️ | Explainable AI in Diabetic Retinopathy Diagnosis (CNN + Grad-CAM) | Book chapter, CRC Press · [DOI: 10.1201/9781042033942-15](https://doi.org/10.1201/9781042033942-15) |
+| 📄 | Document Summarizer: A Machine Learning Approach to PDF Summarization | ICSIAIML 2025, Atlantis Press (Springer Nature) · [DOI: 10.2991/978-94-6463-948-3_50](https://doi.org/10.2991/978-94-6463-948-3_50) |
 
 **Key results**
 - Depth pruning drives **function calling and maths to near zero** in every model family, and damaged capabilities break in a consistent order (**Kendall's W = 0.92**).

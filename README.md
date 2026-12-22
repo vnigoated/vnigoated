@@ -26,7 +26,7 @@
 |---|---|---|
 | 🧠 | **What Breaks and What Comes Back:** Capability Damage and Recovery in Depth-Pruned Small Language Models | [arXiv:2611.00877](https://arxiv.org/abs/2611.00877) · [code](https://github.com/vnigoated/depth-pruned-slm-recovery) |
 | 🔗 | Robust Decentralized Federated Learning via Drift-Aware Dynamic Gradient Pruning | IEEE ICONAT 2026 |
-| 🛡️ | Zero-Contamination Incident Response: NFS-Based Remote Forensic Execution with WORM Evidence Storage | IEEE ICUIS 2026 |
+| 🛡️ | Zero-Contamination Incident Response: NFS-Based Remote Forensic Execution with WORM Evidence Storage for Enterprise Web Services | IEEE ICUIS 2026 · [DOI: 10.1109/ICUIS70669.2026.11790552](https://doi.org/10.1109/ICUIS70669.2026.11790552) |
 | 👁️ | Explainable AI in Diabetic Retinopathy Diagnosis (CNN + Grad-CAM) | Book chapter, CRC Press · [DOI: 10.1201/9781042033942-15](https://doi.org/10.1201/9781042033942-15) |
 
 **Key results**
